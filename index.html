@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aromata Ordering System</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.5.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.5.1/core.js"></script>
+</head>
+
+<body>
+    <h1>Aromata Ordering System</h1>
+
+    <form id="menu_list">
+        <label><input type="checkbox" id="angus_steak"> Angus Steak - ₱499.00</label><br>
+        <label><input type="checkbox" id="crispy_chicken_wings"> Crispy Chicken Wings - ₱399.00</label><br>
+        <label><input type="checkbox" id="creme_brulee"> Crème Brûlée - ₱199.00</label><br>
+        <label><input type="checkbox" id="meat_platter"> Meat Platter - ₱599.00</label><br>
+    </form>
+
+    <h3>Customer Info</h3>
+    <input type="text" id="cust_name" placeholder="Name"><br>
+    <input type="text" id="cust_address" placeholder="Address"><br>
+    <input type="text" id="cust_contact" placeholder="Contact Number"><br>
+
+    <button type="button" py-click="make_order">Submit Order</button>
+
+    <div id="output"></div>
+
+    <py-script src="main.py"></py-script>
+</body>
+</html>
